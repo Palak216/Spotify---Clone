@@ -23,7 +23,6 @@ spotify/
 
 ## 📸 Screenshot
 ![Screenshot](assets/screenshot.png)  
-*Tip: Take a screenshot of your project and save it in the `assets` folder.*
 
 ---
 
