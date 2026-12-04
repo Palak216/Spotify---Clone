@@ -34,12 +34,5 @@ spotify/
 
 ---
 
-## 🔗 Live Demo
-*(Optional: If you deploy later via GitHub Pages)*  
-[View Live on GitHub Pages](https://palak216.github.io/Spotify---Clone/)
-
----
-
-## 📌 Notes
+## 📌 Note
 This project is **HTML and CSS only** — no backend or database.  
-Perfect for practicing UI design and layout skills.
